@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER SHIELD | Home - Advanced Cyber Security</title>
+    <!-- Google Fonts: Orbitron & Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="cyber-dark">
+
+    <!-- 1. NAVBAR -->
+    <nav class="navbar glass">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">CYBER<span>SHIELD</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="threats.html" class="nav-link">Threats</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-btns">
+                <button id="theme-toggle" class="icon-btn glow-text" title="Toggle Theme">
+                    <i class="bi bi-cpu"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="hero" id="home">
+        <div class="hero-video-bg">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1920&auto=format&fit=crop" alt="Cyber Security Background">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center">
+            <h1 class="glitch-text reveal">Protecting Your Digital World</h1>
+            <p class="reveal">Advanced Cyber Security Solutions for Modern Businesses. We stay one step ahead of the threats.</p>
+            <div class="hero-actions reveal">
+                <a href="services.html" class="btn btn-cyber">Explore Services</a>
+                <a href="contact.html" class="btn btn-outline-cyber">Contact Us</a>
+            </div>
+        </div>
+        <div class="cyber-scroll-down">
+            <a href="#intro"><i class="bi bi-chevron-double-down"></i></a>
+        </div>
+    </header>
+
+    <!-- 3. SHORT INTRO SECTION -->
+    <section class="intro section-padding" id="intro">
+        <div class="container text-center">
+            <div class="max-800 scroll-reveal">
+                <h2 class="section-title center">Security at the <span class="cyan-text">Core</span></h2>
+                <p class="lead mt-4">CYBER SHIELD is a leading provider of comprehensive security solutions. In an era where data is the new currency, we provide the vaults and the sentries to keep your assets safe from global threats.</p>
+                <a href="about.html" class="btn btn-outline-cyber mt-4">Learn More About Our Mission</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICES PREVIEW SECTION -->
+    <section class="services-preview section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal">
+                <h2 class="section-title center">Defensive <span class="cyan-text">Capabilities</span></h2>
+                <p>A glimpse into our enterprise-grade security layers.</p>
+            </div>
+            
+            <div class="services-grid grid-3 mt-5">
+                <div class="card service-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <i class="bi bi-shield-lock-fill service-icon"></i>
+                    <h3>Network Security</h3>
+                    <p>Robust firewalls and intrusion prevention systems to keep intruders out.</p>
+                </div>
+                <div class="card service-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <i class="bi bi-bug-fill service-icon"></i>
+                    <h3>Penetration Testing</h3>
+                    <p>Ethical hacking to identify vulnerabilities before attackers do.</p>
+                </div>
+                <div class="card service-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <i class="bi bi-cloud-check-fill service-icon"></i>
+                    <h3>Cloud Security</h3>
+                    <p>Protecting your data and applications across all cloud environments.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 scroll-reveal">
+                <a href="services.html" class="btn btn-cyber">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER -->
+    <footer class="cyber-footer">
+        <div class="container grid-3">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">CYBER<span>SHIELD</span></a>
+                <p>Securing the digital frontier with next-generation AI and expert human analysis. Your safety is our code.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Access</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="threats.html">Threats</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-terminal">
+                <h4>System Status</h4>
+                <div class="terminal-box">
+                    <p>> ALL SYSTEMS ONLINE</p>
+                    <p>> THREAT LEVEL: LOW</p>
+                    <p>> ENCRYPTION: ACTIVE</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center mt-5">
+            <p>&copy; 2026 CYBER SHIELD SECURITY. All rights reserved. // SECURED BY CS</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top glow-shadow" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
